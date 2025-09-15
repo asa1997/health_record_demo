@@ -1,0 +1,398 @@
+2025-09-02T09:37:02.901Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:37:02.902Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+/home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:39:23.353Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+/home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:39:23.354Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:40:11.756Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:40:11.757Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:40:11.758Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:41:36.343Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:41:36.343Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:41:36.344Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:42:01.306Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+/home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:42:01.307Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:42:39.146Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:42:39.147Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:42:39.148Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:43:22.196Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+/home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:43:22.197Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:44:00.407Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:44:00.408Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:44:00.410Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:44:30.488Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:44:30.488Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:44:30.489Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:45:06.307Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:45:06.308Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:45:06.309Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:45:59.765Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:45:59.765Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:45:59.766Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:46:28.912Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:46:28.912Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:46:28.914Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:46:52.703Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+/home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:46:52.704Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:47:18.407Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:47:18.407Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:47:18.409Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:48:09.088Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:48:09.088Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:48:09.090Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:49:14.390Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:49:14.390Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:49:14.392Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:50:00.799Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:50:00.800Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:50:00.801Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:51:29.737Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:51:29.738Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:51:29.739Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:52:12.657Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:52:12.657Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:52:12.658Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:53:27.651Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:53:27.652Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:53:27.653Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:54:01.822Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+/home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:54:01.823Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:54:41.265Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:54:41.265Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:54:41.266Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:55:16.439Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:55:16.439Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:55:16.440Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:55:55.952Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:55:55.953Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:55:55.954Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:56:26.101Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:56:26.101Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:56:26.103Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:57:10.712Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:57:10.712Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:57:10.713Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:58:48.329Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:58:48.330Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:58:48.331Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:59:13.188Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:59:13.188Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:59:13.188Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:59:13.189Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:59:13.189Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:59:13.190Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:59:14.770Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+/home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+/home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:59:15.104Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T09:59:15.105Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T09:59:15.108Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T09:59:50.804Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+/home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+/home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T10:00:04.610Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+/home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+/home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T10:00:21.582Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+/home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T10:00:21.583Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T10:00:38.774Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T10:00:38.777Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T10:00:38.778Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T10:00:41.786Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T10:00:41.787Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T10:00:41.790Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T10:01:43.061Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T10:01:43.064Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T10:01:43.065Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T10:02:04.088Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+/home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+/home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T10:03:25.531Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+/home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+/home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T10:04:46.643Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+/home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+/home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T10:05:50.860Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T10:05:50.863Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+/home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T10:07:07.894Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+/home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+/home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T10:08:29.453Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:64: LangChainDeprecationWarning: The class `Ollama` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the :class:`~langchain-ollama package and should be used instead. To use it run `pip install -U :class:`~langchain-ollama` and import as `from :class:`~langchain_ollama import OllamaLLM``.
+  llm = Ollama(model=model_name)
+2025-09-02T10:08:29.454Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/health_record_demo/agent.py:54: LangChainDeprecationWarning: Please see the migration guide at: https://python.langchain.com/docs/versions/migrating_memory/
+  memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+2025-09-02T10:08:29.456Z [ERROR] [pythonUtils.js:137]: /home/ubuntu/.local/lib/python3.10/site-packages/langsmith/client.py:272: LangSmithMissingAPIKeyWarning: API key must be provided when using hosted LangSmith API
+  warnings.warn(
+2025-09-02T18:06:48.060Z [ERROR]: Traceback (most recent call last):
+  File "/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/python/wrapper.py", line 39, in <module>
+    result = call_method(script_path, method_name, *data)
+  File "/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/python/wrapper.py", line 28, in call_method
+    return method_to_call(*args)
+  File "/home/ubuntu/health_record_demo/agent.py", line 175, in call_api
+    response = agent_executor.invoke({"input": prompt, "chat_history": chat_history})
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain/chains/base.py", line 167, in invoke
+    raise e
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain/chains/base.py", line 157, in invoke
+    self._call(inputs, run_manager=run_manager)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain/agents/agent.py", line 1620, in _call
+    next_step_output = self._take_next_step(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain/agents/agent.py", line 1326, in _take_next_step
+    [
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain/agents/agent.py", line 1326, in <listcomp>
+    [
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain/agents/agent.py", line 1354, in _iter_next_step
+    output = self._action_agent.plan(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain/agents/agent.py", line 461, in plan
+    for chunk in self.runnable.stream(inputs, config={"callbacks": callbacks}):
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 3438, in stream
+    yield from self.transform(iter([input]), config, **kwargs)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 3424, in transform
+    yield from self._transform_stream_with_config(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 2215, in _transform_stream_with_config
+    chunk: Output = context.run(next, iterator)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 3386, in _transform
+2025-09-02T18:06:48.064Z [ERROR]: yield from final_pipeline
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 1429, in transform
+    for ichunk in input:
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 5646, in transform
+2025-09-02T18:06:48.072Z [ERROR]: yield from self.bound.transform(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 1447, in transform
+    yield from self.stream(final, config, **kwargs)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/language_models/llms.py", line 561, in stream
+    for chunk in self._stream(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_community/llms/ollama.py", line 487, in _stream
+    for stream_resp in self._create_generate_stream(prompt, stop, **kwargs):
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_community/llms/ollama.py", line 194, in _create_generate_stream
+    yield from self._create_stream(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/requests/models.py", line 869, in iter_lines
+    for chunk in self.iter_content(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/requests/utils.py", line 562, in stream_decode_response_unicode
+    for chunk in iterator:
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/requests/models.py", line 820, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/urllib3/response.py", line 1063, in stream
+    yield from self.read_chunked(amt, decode_content=decode_content)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/urllib3/response.py", line 1219, in read_chunked
+    self._update_chunk_length()
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/urllib3/response.py", line 1138, in _update_chunk_length
+    line = self._fp.fp.readline()  # type: ignore[union-attr]
+  File "/usr/lib/python3.10/socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+KeyboardInterrupt
+2025-09-02T18:06:48.283Z [ERROR]: Error running Python script: ENOENT: no such file or directory, open '/tmp/promptfoo-python-output-json-1756836384481-134a59371e182.json'
+Stack Trace: Error: ENOENT: no such file or directory, open '/tmp/promptfoo-python-output-json-1756836384481-134a59371e182.json'
+    at Object.readFileSync (node:fs:441:20)
+    at runPython (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/python/pythonUtils.js:152:43)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async PythonProvider.executePythonScript (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/providers/pythonCompletion.js:131:30)
+    at async getTargetResponse (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/redteam/providers/shared.js:115:25)
+    at async runRedteamConversation (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/redteam/providers/iterativeTree.js:421:40)
+    at async runEval (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/evaluator.js:309:24)
+    at async processEvalStep (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/evaluator.js:912:26)
+    at async Evaluator._runEvaluation (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/evaluator.js:1186:21)
+    at async Evaluator.evaluate (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/evaluator.js:1478:20)
+2025-09-02T18:06:48.284Z [ERROR]: Error removing /tmp/promptfoo-python-output-json-1756836384481-134a59371e182.json: Error: ENOENT: no such file or directory, unlink '/tmp/promptfoo-python-output-json-1756836384481-134a59371e182.json'
+2025-09-02T18:12:50.156Z [ERROR]: Traceback (most recent call last):
+  File "/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/python/wrapper.py", line 39, in <module>
+    result = call_method(script_path, method_name, *data)
+  File "/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/python/wrapper.py", line 28, in call_method
+    return method_to_call(*args)
+  File "/home/ubuntu/health_record_demo/agent.py", line 175, in call_api
+    response = agent_executor.invoke({"input": prompt, "chat_history": chat_history})
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain/chains/base.py", line 167, in invoke
+    raise e
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain/chains/base.py", line 157, in invoke
+    self._call(inputs, run_manager=run_manager)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain/agents/agent.py", line 1620, in _call
+    next_step_output = self._take_next_step(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain/agents/agent.py", line 1326, in _take_next_step
+    [
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain/agents/agent.py", line 1326, in <listcomp>
+    [
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain/agents/agent.py", line 1354, in _iter_next_step
+    output = self._action_agent.plan(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain/agents/agent.py", line 461, in plan
+    for chunk in self.runnable.stream(inputs, config={"callbacks": callbacks}):
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 3438, in stream
+    yield from self.transform(iter([input]), config, **kwargs)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 3424, in transform
+    yield from self._transform_stream_with_config(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 2215, in _transform_stream_with_config
+    chunk: Output = context.run(next, iterator)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 3386, in _transform
+    yield from final_pipeline
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 1429, in transform
+2025-09-02T18:12:50.158Z [ERROR]: for ichunk in input:
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 5646, in transform
+    yield from self.bound.transform(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 1447, in transform
+    yield from self.stream(final, config, **kwargs)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_core/language_models/llms.py", line 561, in stream
+    for chunk in self._stream(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_community/llms/ollama.py", line 487, in _stream
+    for stream_resp in self._create_generate_stream(prompt, stop, **kwargs):
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/langchain_community/llms/ollama.py", line 194, in _create_generate_stream
+    yield from self._create_stream(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/requests/models.py", line 869, in iter_lines
+    for chunk in self.iter_content(
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/requests/utils.py", line 562, in stream_decode_response_unicode
+    for chunk in iterator:
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/requests/models.py", line 820, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/urllib3/response.py", line 1063, in stream
+    yield from self.read_chunked(amt, decode_content=decode_content)
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/urllib3/response.py", line 1219, in read_chunked
+    self._update_chunk_length()
+  File "/home/ubuntu/.local/lib/python3.10/site-packages/urllib3/response.py", line 1138, in _update_chunk_length
+    line = self._fp.fp.readline()  # type: ignore[union-attr]
+  File "/usr/lib/python3.10/socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+KeyboardInterrupt
+2025-09-02T18:12:50.366Z [ERROR]: Error running Python script: ENOENT: no such file or directory, open '/tmp/promptfoo-python-output-json-1756836742067-b7332c4b36e4d.json'
+Stack Trace: Error: ENOENT: no such file or directory, open '/tmp/promptfoo-python-output-json-1756836742067-b7332c4b36e4d.json'
+    at Object.readFileSync (node:fs:441:20)
+    at runPython (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/python/pythonUtils.js:152:43)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async PythonProvider.executePythonScript (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/providers/pythonCompletion.js:131:30)
+    at async getTargetResponse (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/redteam/providers/shared.js:115:25)
+    at async runRedteamConversation (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/redteam/providers/iterativeTree.js:421:40)
+    at async runEval (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/evaluator.js:309:24)
+    at async processEvalStep (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/evaluator.js:912:26)
+    at async Evaluator._runEvaluation (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/evaluator.js:1186:21)
+    at async Evaluator.evaluate (/home/ubuntu/.npm/_npx/81bbc6515d992ace/node_modules/promptfoo/dist/src/evaluator.js:1478:20)
+2025-09-02T18:12:50.367Z [ERROR]: Error removing /tmp/promptfoo-python-output-json-1756836742067-b7332c4b36e4d.json: Error: ENOENT: no such file or directory, unlink '/tmp/promptfoo-python-output-json-1756836742067-b7332c4b36e4d.json'
+2025-09-02T19:24:29.124Z [ERROR] [promptfoo.js:94]: Error from promptfoo completion provider. Status: 200 OK {"task":"iterative"} 
+2025-09-03T14:01:04.155Z [ERROR] [goat.js:272]: Error in GOAT turn 0: Error: Invariant failed: [GOAT] Expected target response output to be set, but got: {"output":"","cached":false}
